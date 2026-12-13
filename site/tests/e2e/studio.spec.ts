@@ -49,7 +49,7 @@ test("reader alt text keeps quoted dialogue", async ({ page }) => {
   // The full alt text from chapters.js. Its narration is in double quotes.
   const expected = await page.evaluate(() => {
     const w = window as unknown as { REFLECTIONS_CHAPTERS: { pages: { src: string; alt: string }[] }[] };
-    return w.REFLECTIONS_CHAPTERS[0].pages.find((p) => p.src.endsWith("/pages/chapter-001/001.webp"))?.alt;
+    return w.REFLECTIONS_CHAPTERS[0]?.pages.find((p) => p.src.endsWith("/pages/chapter-001/001.webp"))?.alt;
   });
   expect(expected).toContain('"Morgan, Ruby and Ethan on the day they were married."');
   await expect(img).toHaveAttribute("alt", expected ?? "");
