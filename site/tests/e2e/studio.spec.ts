@@ -36,6 +36,25 @@ test("the public reader still works and has no studio links to drafts", async ({
   await expectAccessible(page);
 });
 
+test("reader alt text keeps quoted dialogue", async ({ page }) => {
+  await page.goto("/series");
+  await page.getByRole("button", { name: "Yes, I'm 18 or older" }).click();
+  const img = page.locator("#reader .reader-page img");
+  const next = page.locator('[data-reader-next][data-pos="top"]');
+  // The opening covers come first. Turn pages until story page 001 shows.
+  for (let i = 0; i < 6 && !(await img.getAttribute("src"))?.endsWith("/pages/chapter-001/001.webp"); i++) {
+    await next.click();
+  }
+  await expect(img).toHaveAttribute("src", /\/pages\/chapter-001\/001\.webp$/);
+  // The full alt text from chapters.js. Its narration is in double quotes.
+  const expected = await page.evaluate(() => {
+    const w = window as unknown as { REFLECTIONS_CHAPTERS: { pages: { src: string; alt: string }[] }[] };
+    return w.REFLECTIONS_CHAPTERS[0].pages.find((p) => p.src.endsWith("/pages/chapter-001/001.webp"))?.alt;
+  });
+  expect(expected).toContain('"Morgan, Ruby and Ethan on the day they were married."');
+  await expect(img).toHaveAttribute("alt", expected ?? "");
+});
+
 test("the studio requires sign-in", async ({ page }) => {
   await page.goto("/admin#/dashboard");
   await expect(page).toHaveURL(/\/admin\/login/);
