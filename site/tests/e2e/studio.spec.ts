@@ -40,10 +40,16 @@ test("reader alt text keeps quoted dialogue", async ({ page }) => {
   await page.goto("/series");
   await page.getByRole("button", { name: "Yes, I'm 18 or older" }).click();
   const img = page.locator("#reader .reader-page img");
-  const next = page.locator('[data-reader-next][data-pos="top"]');
+  // Wide screens show the side arrows and hide the top bar, so use whichever Next is visible.
+  const next = page.locator("[data-reader-next]:visible").first();
   // The opening covers come first. Turn pages until story page 001 shows.
-  for (let i = 0; i < 6 && !(await img.getAttribute("src"))?.endsWith("/pages/chapter-001/001.webp"); i++) {
+  await expect(img).toBeVisible();
+  for (let i = 0; i < 6; i++) {
+    const src = (await img.getAttribute("src")) ?? "";
+    if (src.endsWith("/pages/chapter-001/001.webp")) break;
     await next.click();
+    // Wait for the page to turn before checking again, so a fast loop can't skip past page 001.
+    await expect(img).not.toHaveAttribute("src", src);
   }
   await expect(img).toHaveAttribute("src", /\/pages\/chapter-001\/001\.webp$/);
   // The full alt text from chapters.js. Its narration is in double quotes.
