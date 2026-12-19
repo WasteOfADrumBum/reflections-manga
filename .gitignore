@@ -41,3 +41,6 @@ desktop.ini
 site/test-results/
 site/.function-check/
 site/playwright-report/
+
+# ModsPack reports (CI uploads them as an artifact)
+.modspack/reports/
