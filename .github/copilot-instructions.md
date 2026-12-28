@@ -1,6 +1,6 @@
 <!-- one-small-engineering:ai-standards v1 -->
 
-## One Small AI Engineering Standards (policy 1.1.0)
+## One Small AI Engineering Standards (policy 1.2.0)
 
 Shared policies from One Small Engineering apply here. Full text: `.ai/shared/`. Project rules: `.ai/project.md` and any text in this file outside managed blocks.
 
@@ -68,6 +68,7 @@ Shared policies from One Small Engineering apply here. Full text: `.ai/shared/`.
 - Roles: Architect (assess, design, plan), Developer (build), QA (test, accessibility, regression), Reviewer (review, security, acceptance).
 - Parallel agents only on independent work, never on the same files; use worktrees or branches where supported, otherwise run the roles in sequence with the same checks.
 - No agent approves its own work. Hand off with done, remaining, branch and commit, checks and results, blockers and the next step; follow the project's continuity contract if it has one.
+- Keep the handoff current: any PR with a meaningful change (feature, fix, decision, new blocker or owner step) also refreshes the project's checkpoint, `.engineering/state.json`, which regenerates `.engineering/HANDOFF.md` and `STATUS.md`. Start every session by reading `.engineering/HANDOFF.md`. A repository without `.engineering/` gets the continuity install first.
 
 ### Persistent project learning (`.ai/shared/learning.md`)
 
@@ -86,3 +87,16 @@ Shared policies from One Small Engineering apply here. Full text: `.ai/shared/`.
 Before work in an area, read its full policy (`autonomy.md`, `security.md`, `architecture.md`, `code-quality.md`, `testing.md`, `accessibility.md`, `documentation.md`, `completion.md`, `collaboration.md`, `learning.md`, `project-context.md`). Do not edit `.ai/shared/` or this block; they are managed from One Small Engineering with `ose ai sync`.
 
 <!-- /one-small-engineering:ai-standards -->
+
+<!-- one-small-engineering:continuity v1 -->
+
+## Engineering Hub continuity (v1)
+
+This project is governed by https://github.com/WasteOfADrumBum/one-small-engineering. The full contract is `standards/agent-continuity.md` there. In short:
+
+- **Start:** read this file, `.engineering/HANDOFF.md` and `.engineering/state.json`. Then check GitHub (branch head, open PRs, CI) against the recorded commit. If they disagree, trust GitHub and say so. Look for another agent's active task before starting your own.
+- **During:** keep tasks small, run the relevant tests, and checkpoint after each finished task or decision. Do not put secrets in `.engineering/`.
+- **Hand off or finish:** write a checkpoint (`node <hub>/scripts/state/cli.mjs checkpoint ...`, or edit `state.json` by the schema, bump `revision`, and regenerate the two views). Record what is done, what remains, branch and SHA, tests run and failed, blockers, decisions, the exact next step, and whether uncommitted work exists outside the checkpoint.
+- **Never:** record a human verification, approval or release decision; claim tests you did not run; treat a previous agent's notes as verified. Release approval belongs to Joshua Small.
+
+<!-- /one-small-engineering:continuity -->
