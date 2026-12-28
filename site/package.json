@@ -18,7 +18,7 @@
     "hash-password": "tsx scripts/hash-password.ts"
   },
   "dependencies": {
-    "@vercel/blob": "^2.9.0",
+    "@vercel/blob": "^3.0.1",
     "@vercel/functions": "^3.11.3",
     "openai": "^7.82.1",
     "pg": "^8.23.1",
