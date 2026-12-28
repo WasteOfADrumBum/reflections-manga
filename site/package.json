@@ -19,7 +19,7 @@
   },
   "dependencies": {
     "@vercel/blob": "^3.0.1",
-    "@vercel/functions": "^3.11.3",
+    "@vercel/functions": "^4.0.8",
     "openai": "^7.82.1",
     "pg": "^8.23.1",
     "sharp": "^0.35.6",
