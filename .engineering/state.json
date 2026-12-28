@@ -1,14 +1,14 @@
 {
   "stateVersion": 1,
-  "revision": 2,
-  "checkpointId": "provenance-2026-12-28",
+  "revision": 3,
+  "checkpointId": "ts7-2026-12-28",
   "projectId": "reflections-manga",
   "repository": "https://github.com/WasteOfADrumBum/reflections-manga",
   "hub": "https://github.com/WasteOfADrumBum/one-small-engineering",
   "recorded": {
     "branch": "main",
-    "commit": "6caa9cd834568c88d821d1eff47567a2ec20da10",
-    "recordedAt": "2026-12-28T17:36:37Z"
+    "commit": "1527d8003be7d3c45d53443113ebb2daa68dd285",
+    "recordedAt": "2026-12-28T20:52:03Z"
   },
   "development": {
     "milestone": "Reflections reader site and Studio live; chapter 001 in progress",
@@ -21,7 +21,9 @@
       "PR #46 (2026-12-19): ModsPack release check in advisory mode",
       "PR #48 (2026-12-26): product, design and threat model docs plus a verify skill",
       "This PR: continuity contract installed and first checkpoint",
-      "PR #50 (2026-12-28): AI provenance adopted: agents sign commits (AI-Agent trailers), fill the PR Provenance section and append .engineering/PROVENANCE.md; advisory Provenance check added"
+      "PR #50 (2026-12-28): AI provenance adopted: agents sign commits (AI-Agent trailers), fill the PR Provenance section and append .engineering/PROVENANCE.md; advisory Provenance check added",
+      "PR #47 (2026-12-28): weekly minor and patch updates merged",
+      "PR #51 (2026-12-28): site type check runs on TypeScript 7.1.2 via a typescript7 alias; typescript stays 6.x for ESLint (docs/typescript-7.md); supersedes Dependabot #43"
     ],
     "inProgress": [
       "Dependabot PR #47 (minor and patch group) open",
@@ -49,7 +51,15 @@
     ]
   },
   "verification": {
-    "testsRun": [],
+    "testsRun": [
+      {
+        "command": "cd site && npm run lint && npm run typecheck && npm test && npm run check:bundle",
+        "result": "pass",
+        "commit": null,
+        "at": "2026-12-28T20:52:03Z",
+        "ciRunUrl": null
+      }
+    ],
     "unverifiedChanges": []
   },
   "handoff": {
@@ -57,7 +67,7 @@
       "tool": "Claude Code (Claude Duet)",
       "model": null
     },
-    "checkpointedAt": "2026-12-28T17:36:37Z",
+    "checkpointedAt": "2026-12-28T20:52:03Z",
     "unfinished": [
       "Owner: page standards (ratio, resolution, reading direction, lettering) in series/art-direction.md",
       "Owner: Protect main ruleset (none on this repo, checked 2026-12-28)",

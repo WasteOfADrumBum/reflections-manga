@@ -1,4 +1,4 @@
-<!-- generated from .engineering/state.json (revision 2); edit state.json through a checkpoint, not this file -->
+<!-- generated from .engineering/state.json (revision 3); edit state.json through a checkpoint, not this file -->
 
 # reflections-manga: development status
 
@@ -7,8 +7,8 @@ All values are **agent-reported**, not independently verified. Check GitHub befo
 - Milestone: Reflections reader site and Studio live; chapter 001 in progress
 - Active task: none recorded
 - Branch: `main`
-- Recorded commit: `6caa9cd` on `main`
-- Last checkpoint: 2026-12-28T17:36:37Z by Claude Code (Claude Duet)
+- Recorded commit: `1527d80` on `main`
+- Last checkpoint: 2026-12-28T20:52:03Z by Claude Code (Claude Duet)
 
 ## Next action
 
@@ -22,6 +22,8 @@ Merge #47 once studio CI is green; check #43 (TypeScript 7) the way Photo and UI
 - PR #48 (2026-12-26): product, design and threat model docs plus a verify skill
 - This PR: continuity contract installed and first checkpoint
 - PR #50 (2026-12-28): AI provenance adopted: agents sign commits (AI-Agent trailers), fill the PR Provenance section and append .engineering/PROVENANCE.md; advisory Provenance check added
+- PR #47 (2026-12-28): weekly minor and patch updates merged
+- PR #51 (2026-12-28): site type check runs on TypeScript 7.1.2 via a typescript7 alias; typescript stays 6.x for ESLint (docs/typescript-7.md); supersedes Dependabot #43
 
 ## In progress
 
@@ -30,7 +32,7 @@ Merge #47 once studio CI is green; check #43 (TypeScript 7) the way Photo and UI
 
 ## Tests (agent-reported)
 
-_none recorded_
+- `cd site && npm run lint && npm run typecheck && npm test && npm run check:bundle`: pass, 2026-12-28T20:52:03Z
 
 ## Unverified changes
 
