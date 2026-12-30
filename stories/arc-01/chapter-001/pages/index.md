@@ -14,7 +14,6 @@ Main: P001–P014 after merged PR #54. This batch adds P015–P017 as working dr
 | 012 | [PNG](A01-C001-P012.png) | [WebP](../../../../site/pages/chapter-001/012.webp) | Draft review |
 | 013 | [PNG](A01-C001-P013.png) | [WebP](../../../../site/pages/chapter-001/013.webp) | Draft review |
 | 014 | [PNG](A01-C001-P014.png) | [WebP](../../../../site/pages/chapter-001/014.webp) | Draft review |
-
 | 015 | [PNG](A01-C001-P015.png) | [WebP](../../../../site/pages/chapter-001/015.webp) | Draft review |
 | 016 | [PNG](A01-C001-P016.png) | [WebP](../../../../site/pages/chapter-001/016.webp) | Draft review |
 | 017 | [PNG](A01-C001-P017.png) | [WebP](../../../../site/pages/chapter-001/017.webp) | Draft review |
