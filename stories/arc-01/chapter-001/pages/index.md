@@ -2,7 +2,7 @@
 
 ## Current v2 · review PR #54
 
-Main: P001–P006. Review branch: P007–P011 staged. P007 accepted for staging; P008–P011 drafts awaiting owner review. Each source PNG and WebP decodes at 1024 × 1536. The historical list and hashes below belong to v1, not the current v2 files.
+Main: P001–P006. Review branch: P007–P014 staged. P007 accepted for staging; P008–P014 drafts awaiting owner review. Each source PNG and WebP decodes at 1024 × 1536. The historical list and hashes below belong to v1, not the current v2 files.
 
 | v2 page | Source | Reader | Status |
 |---|---|---|---|
@@ -11,6 +11,9 @@ Main: P001–P006. Review branch: P007–P011 staged. P007 accepted for staging;
 | 009 | [PNG](A01-C001-P009.png) | [WebP](../../../../site/pages/chapter-001/009.webp) | Draft review |
 | 010 | [PNG](A01-C001-P010.png) | [WebP](../../../../site/pages/chapter-001/010.webp) | Draft review |
 | 011 | [PNG](A01-C001-P011.png) | [WebP](../../../../site/pages/chapter-001/011.webp) | Draft review |
+| 012 | [PNG](A01-C001-P012.png) | [WebP](../../../../site/pages/chapter-001/012.webp) | Draft review |
+| 013 | [PNG](A01-C001-P013.png) | [WebP](../../../../site/pages/chapter-001/013.webp) | Draft review |
+| 014 | [PNG](A01-C001-P014.png) | [WebP](../../../../site/pages/chapter-001/014.webp) | Draft review |
 
 ## Historical v1 inventory
 

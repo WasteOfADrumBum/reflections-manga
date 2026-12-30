@@ -4,11 +4,12 @@
 
 ## Current v2 production · Dec 30, 2026 · artwork review
 
-- Draft [PR #54](https://github.com/WasteOfADrumBum/reflections-manga/pull/54): P007 approved for staging; P008–P011 working drafts, not final canon. Source PNGs and 1024×1536 reader WebPs on review branch only. Main remains P001–P006.
+- Draft [PR #54](https://github.com/WasteOfADrumBum/reflections-manga/pull/54): P007 approved for staging; P008–P014 working drafts, not final canon. Source PNGs and 1024×1536 reader WebPs on review branch only. Main remains P001–P006.
 - P008: Morgan, Avery, Rowan, Riley → P007; corrected panel 3 speech order. P009: Ethan, Morgan → P008. P010: all six sheets → P009; final row is the stored steps photograph. P011: Ethan, Ruby, Morgan → P010 and crop of its last panel.
 - Exact P010 reference crop (source PNG, pixel bounds left 8, top 957, right 1016, bottom 1528); reuse for subsequent views. P011 phone insert visually matches the group shot, but is not verified pixel-identical. P010 top panel hand touches rear of horizontal phone; review before final art approval. No new canon or edits to scripts.
 - P002 and P006 reader alt descriptions reconciled against actual published images. No alterations to those images.
-- Next: P012, using existing v2 guide and the selected P011. Continue in sequence on a review branch, with drafts clearly marked, no merge or publishing without owner approval.
+- P012–P014 added: lawn cat photo, Ruby/Ethan conversation and Morgan joining on the steps. P012 phone orientation corrected; preview remains an approximation; use bottom-panel group composition for pp28–29 (Morgan behind, Rowan left, Riley middle, Avery right), no new canon. P013 removed unintended Ethan ring; Ruby's band preserved. P014 phone pocketed.
+- Next: P015, using existing v2 guide and the selected P014. Continue in sequence on a review branch, with drafts clearly marked, no merge or publishing without owner approval. Continue other arcs after this chapter using [all-arc queue](../../../production/arc-production-queue.md), with drafts distinct from canon.
 
 ## Previous version · v1
 
