@@ -1,22 +1,23 @@
-<!-- generated from .engineering/state.json (revision 3) -->
+<!-- generated from .engineering/state.json (revision 4) -->
 
 # Handoff: reflections-manga
 
 Read this, then **verify against GitHub** (branch head, open PRs, CI) before continuing. Nothing below is independently verified.
 
-- Checkpoint: revision 3, `ts7-2026-12-28`, 2026-12-28T20:52:03Z by Claude Code (Claude Duet)
-- Written by: a local edit that the agent then pushed; confirm the branch head matches
+- Checkpoint: revision 4, `reflections-v2-p007-011-2026-12-30`, 2026-12-30T02:33:13.210Z by chatgpt-codex
+- Written by: the hub writer (committed through the GitHub API)
 - Uncommitted work outside this checkpoint: **none**
 
 ## Continue with
 
-Trust GitHub over this file. Context docs: docs/PRODUCT.md, docs/DESIGN.md, docs/SECURITY.md (threat model), .claude/skills/verify/SKILL.md. Story canon lives in series/, characters/, continuity/ and stories/; read prompts/workflow/10-resume-and-handoff.md for chapter work. Image generation in Studio stays off (STUDIO_GENERATION_ENABLED) unless Joshua Small turns it on: he makes images in ChatGPT and commits them.
+PR #54 is a draft; branch includes P007–P011 source/reader assets, no main changes. Next P012 from v2 page guide/selected P011; exact P010 bottom photo crop x=8 y=957 width=1008 height=571. No Studio generation, paid API calls, or merge. Check current GitHub branch before continuing.
 
 ## Unfinished
 
 - Owner: page standards (ratio, resolution, reading direction, lettering) in series/art-direction.md
 - Owner: Protect main ruleset (none on this repo, checked 2026-12-28)
 - Owner: whether the public site gets a Content Security Policy like /admin
+- Owner art review P008–P011; exact-head CI and preview review before merge.
 
 ## Blockers
 

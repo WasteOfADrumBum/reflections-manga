@@ -2,11 +2,13 @@
 
 > **Current retelling · November 18, 2026.** Start with the [v2 page guide and 30 prompts](page-guide-v2.md) or read the [v2 script](script-v2.md). The earlier lock on pages 1–20 and the 32-page plan below belong to v1. Generate page 001-v2 with Ruby, Ethan and Morgan's sheets, then follow the guide in sequence. Existing renders belong to the earlier version.
 
-## Current v2 production · artwork review
+## Current v2 production · Dec 30, 2026 · artwork review
 
-- Review PR #54: P007 source PNG and reader WebP staged after owner art approval. P008–P011 next, in sequential draft review.
-- Main remains P001–P006. No chapter completion or publication implied; do not merge before owner reviews the batch.
-- P007: Ruby → Ethan → published P006; 1024×1536, three panels, dialogue and ring/phone continuity checked. Next P008 uses Morgan → Avery → Rowan → Riley → P007.
+- Draft [PR #54](https://github.com/WasteOfADrumBum/reflections-manga/pull/54): P007 approved for staging; P008–P011 working drafts, not final canon. Source PNGs and 1024×1536 reader WebPs on review branch only. Main remains P001–P006.
+- P008: Morgan, Avery, Rowan, Riley → P007; corrected panel 3 speech order. P009: Ethan, Morgan → P008. P010: all six sheets → P009; final row is the stored steps photograph. P011: Ethan, Ruby, Morgan → P010 and crop of its last panel.
+- Exact P010 reference crop (source PNG, pixel bounds left 8, top 957, right 1016, bottom 1528); reuse for subsequent views. P011 phone insert visually matches the group shot, but is not verified pixel-identical. P010 top panel hand touches rear of horizontal phone; review before final art approval. No new canon or edits to scripts.
+- P002 and P006 reader alt descriptions reconciled against actual published images. No alterations to those images.
+- Next: P012, using existing v2 guide and the selected P011. Continue in sequence on a review branch, with drafts clearly marked, no merge or publishing without owner approval.
 
 ## Previous version · v1
 

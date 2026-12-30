@@ -1,5 +1,20 @@
 # Chapter 001: Working Page Inventory
 
+## Current v2 · review PR #54
+
+Main: P001–P006. Review branch: P007–P011 staged. P007 accepted for staging; P008–P011 drafts awaiting owner review. Each source PNG and WebP decodes at 1024 × 1536. The historical list and hashes below belong to v1, not the current v2 files.
+
+| v2 page | Source | Reader | Status |
+|---|---|---|---|
+| 007 | [PNG](A01-C001-P007.png) | [WebP](../../../../site/pages/chapter-001/007.webp) | Accepted for staging |
+| 008 | [PNG](A01-C001-P008.png) | [WebP](../../../../site/pages/chapter-001/008.webp) | Draft review |
+| 009 | [PNG](A01-C001-P009.png) | [WebP](../../../../site/pages/chapter-001/009.webp) | Draft review |
+| 010 | [PNG](A01-C001-P010.png) | [WebP](../../../../site/pages/chapter-001/010.webp) | Draft review |
+| 011 | [PNG](A01-C001-P011.png) | [WebP](../../../../site/pages/chapter-001/011.webp) | Draft review |
+
+## Historical v1 inventory
+
+
 Updated: 2026-11-13.
 The user reports **pages 001–010 complete**. Ten saved PNG page files are present.
 Pages 001–004 were inspected during the previous batch; pages 005–010 were
