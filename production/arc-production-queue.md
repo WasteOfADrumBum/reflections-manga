@@ -6,7 +6,7 @@ Status: **working draft plan, not new canon or publication approval**. Continue 
 
 | Arc | Story | Concept | Stage |
 |---|---|---|---|
-| 1 | 001 | Three Hearts, Different Needs | Chapter 001 v2, 14/30 staged including six on main; P015 next |
+| 1 | 001 | Three Hearts, Different Needs | Chapter 001 v2, 14/30 on main; P015–P017 draft batch staged; P018 next after review |
 | 1 | 002 | Different Languages | Concept; chapter 002 cover exists; draft script/prompt pack needed |
 | 1 | 009 | Right Beside You | Concept; chapter 003 cover exists; draft script/prompt pack needed |
 | 1 | 007 | Always the One Who Reaches | Concept; chapter 004 cover exists; draft script/prompt pack needed |
@@ -24,7 +24,7 @@ Status: **working draft plan, not new canon or publication approval**. Continue 
 
 ## Routine
 
-1. Finish Chapter 001 from exact v2 prompts (P015–P030). Scan current GitHub paths, draft PRs, and owner feedback first; never recreate an accepted asset.
+1. Finish Chapter 001 from exact v2 prompts (P018–P030). Scan current GitHub paths, draft PRs, and owner feedback first; never recreate an accepted asset.
 2. For each subsequent concept, inspect the concept, bible, relationships, prior-story consequence and roadmap decisions. Draft a bounded chapter plan, then page-by-page script/storyboard/ordered references, prompt pack, and continuity notes. Keep proposed dialogue and unstaged events marked draft. Reuse known character sheets; do not change permanent traits.
 3. Generate sequential artwork from the chosen draft with visual QA and source PNG/reader WebP, actual alt text and revision-aware handoff. If significant canon choices are unresolved, prepare alternative draft approaches and ask one batch of specific questions; continue any independent work that does not decide those choices. Do not declare a story or arc canon-complete without owner review.
 4. Stage review branches/PRs with provenance, checkpoints and relevant CI. No automatic main merge, production publishing, or paid generation. End of Chapter 001 is P030, not the v1 32-page plan. Keep all four arcs moving with future scope selected at concept expansion; no fixed total page count claimed.
