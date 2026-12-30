@@ -22,16 +22,18 @@ export const CRON_SECRET = "test-cron-secret-0123456789abcdef";
 
 /**
  * The repository as the studio sees it after the version 2 reader change
- * (PR 32): chapter 001 shows only the v2 page 001, and the v1 reader files
- * live in site/pages/chapter-001/version_1/. Tests use this view so they do
- * not depend on whether that change has been merged yet.
+ * (PR 32): chapter 001 shows only v2 page 001, with manuscript art for
+ * pages 001–006. The v1 reader files live in site/pages/chapter-001/version_1/.
+ * Freeze both reader and manuscript inventory so fixture expectations stay
+ * deterministic as new real artwork is added to the repository.
  */
 export class V2ReaderRepo implements RepoSource {
   private chaptersJs: Promise<string | null> | undefined;
   constructor(private readonly base: RepoSource) {}
   private static hidden(p: string) {
-    const m = /^site\/pages\/chapter-001\/(\d{3})\.webp$/.exec(p);
-    return m != null && Number(m[1]) > 1;
+    const reader = /^site\/pages\/chapter-001\/(\d{3})\.webp$/.exec(p);
+    const manuscript = /^stories\/arc-01\/chapter-001\/pages\/A01-C001-P(\d{3})\.png$/.exec(p);
+    return (reader != null && Number(reader[1]) > 1) || (manuscript != null && Number(manuscript[1]) > 6);
   }
   private readerJs() {
     this.chaptersJs ??= this.base.readText("site/js/chapters.js").then((js) => {
