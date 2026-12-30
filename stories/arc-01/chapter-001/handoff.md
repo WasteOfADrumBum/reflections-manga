@@ -4,12 +4,19 @@
 
 ## Current v2 production · Dec 30, 2026 · artwork review
 
-- Draft [PR #54](https://github.com/WasteOfADrumBum/reflections-manga/pull/54): P007 approved for staging; P008–P014 working drafts, not final canon. Source PNGs and 1024×1536 reader WebPs on review branch only. Main remains P001–P006.
+- Merged PR #54 has P001–P014 on main; this batch adds P015–P017 drafts. P015: Morgan and Ruby talk about the picture, Ethan stands. P016: Ethan reviews the stored steps photo; revised top panel shows the phone facing Ethan, then a pinch-zoom on glass. The phone photo is visually similar to P010 but not pixel-identical; compare during later photo-continuity repairs. P017: Morgan stands, Ruby speaks to Ethan, phone remains pocketed.
+- Review: exact lettering and panel counts checked visually (3/4/3); Ethan is slightly more muscular than the intended soft build in P015; character likenesses and clothes retained. Earlier P010/P011 phone concerns remain separate art repair.
+- Pre-PR verification: dependency install succeeded with workspace cache; 17 sequential reader assets/alt texts, PNG/WebP decodes, diff whitespace, and Studio bundle check passed. The unchanged main checkout and this content batch both failed the same existing admin UI accessibility test (`lists site images with show/hide controls`, label-content-name-mismatch at `admin-ui.test.ts:218`); Playwright Chromium download returned HTTP 403. PR held pending successful checks; no test, workflow or application-code changes. Claude can reproduce on this branch in its normal environment.
+- Next after this batch: P018 from selected P017. Claude owns clean PR reviews, merges and live-site verification. All pending artwork remains draft.
+
+### Prior batch checkpoint (PR #54)
+
+- Merged [PR #54](https://github.com/WasteOfADrumBum/reflections-manga/pull/54): P007 approved for staging; P008–P014 working drafts, not final canon. Source PNGs and 1024×1536 reader WebPs merged to main.
 - P008: Morgan, Avery, Rowan, Riley → P007; corrected panel 3 speech order. P009: Ethan, Morgan → P008. P010: all six sheets → P009; final row is the stored steps photograph. P011: Ethan, Ruby, Morgan → P010 and crop of its last panel.
 - Exact P010 reference crop (source PNG, pixel bounds left 8, top 957, right 1016, bottom 1528); reuse for subsequent views. P011 phone insert visually matches the group shot, but is not verified pixel-identical. P010 top panel hand touches rear of horizontal phone; review before final art approval. No new canon or edits to scripts.
 - P002 and P006 reader alt descriptions reconciled against actual published images. No alterations to those images.
 - P012–P014 added: lawn cat photo, Ruby/Ethan conversation and Morgan joining on the steps. P012 phone orientation corrected; preview remains an approximation; use bottom-panel group composition for pp28–29 (Morgan behind, Rowan left, Riley middle, Avery right), no new canon. P013 removed unintended Ethan ring; Ruby's band preserved. P014 phone pocketed.
-- Next: P015, using existing v2 guide and the selected P014. Continue in sequence on a review branch, with drafts clearly marked, no merge or publishing without owner approval. Continue other arcs after this chapter using [all-arc queue](../../../production/arc-production-queue.md), with drafts distinct from canon.
+- At that checkpoint, next was P015, using existing v2 guide and the selected P014. Continue in sequence on a review branch, with drafts clearly marked, no merge or publishing without owner approval. Continue other arcs after this chapter using [all-arc queue](../../../production/arc-production-queue.md), with drafts distinct from canon.
 
 ## Previous version · v1
 
