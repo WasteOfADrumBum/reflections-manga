@@ -2,6 +2,12 @@
 
 > **Current retelling · November 18, 2026.** Start with the [v2 page guide and 30 prompts](page-guide-v2.md) or read the [v2 script](script-v2.md). The earlier lock on pages 1–20 and the 32-page plan below belong to v1. Generate page 001-v2 with Ruby, Ethan and Morgan's sheets, then follow the guide in sequence. Existing renders belong to the earlier version.
 
+## Current v2 production · artwork review
+
+- Review PR #54: P007 source PNG and reader WebP staged after owner art approval. P008–P011 next, in sequential draft review.
+- Main remains P001–P006. No chapter completion or publication implied; do not merge before owner reviews the batch.
+- P007: Ruby → Ethan → published P006; 1024×1536, three panels, dialogue and ring/phone continuity checked. Next P008 uses Morgan → Avery → Rowan → Riley → P007.
+
 ## Previous version · v1
 
 Updated: 2026-11-17.

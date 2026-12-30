@@ -8,3 +8,4 @@ One line per pull request, oldest first: `- <date, UTC> | <#PR or branch> | <age
 
 - 2026-12-28 | #50 | claude-duet: made | adopt AI provenance (ai-standards 1.3.0): agent instructions, PR template, this ledger and an advisory check
 - 2026-12-28 | #51 | claude-duet: made | type-check the site with TypeScript 7 via an alias while ESLint stays on 6.x, so Dependabot stops opening TS 7 PRs that cannot install
+- 2026-12-30 | #54 | chatgpt-codex: made | stage chapter 001 v2 pages 007–011 for owner artwork review
