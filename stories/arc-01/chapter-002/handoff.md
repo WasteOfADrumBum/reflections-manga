@@ -1,0 +1,10 @@
+# Chapter 002 v1 draft handoff
+
+Story 002, Different Languages. 16-page proposed draft adaptation, 4/16 draft art generated. Chapter 001 all 30 pages merged PRs #56/#57. Existing chapter 002 cover and end card retained; no changes to canon log or gating. Next P005 from selected P004: Ruby with rose mug and dark green mug, Ethan remains inside, Morgan outside with keys. Maintain afternoon, day-two clothes, closed album on cabinet; no new canon approved.
+
+Read [outline](outline.md), [script](script.md), [continuity](continuity.md), [page guide](page-guide.md) and [draft page inventory](pages/index.md). P003 speech/thought order corrected; note seat-angle and keys hand changes for later draft QA. Four-page batches per Joshua, no need for repeated approval to stage. 
+
+## Pre-PR verification
+Node 22.24.0, npm ci succeeded with workspace cache. Lint/typecheck proceeded to unit tests; separate bundle check passed (2.64 MB, 561 modules) and local reader inventory checked 30 sequential chapter 001 and 4 sequential chapter 002 assets, dimensions and alt descriptions. All eight new images decoded at 1024×1536; git diff --check clean. The exact content checkout's `npm run verify` reported failures in `content.test.ts` ("finds published reader pages for chapter 001 only"; fixture asserts chapter 002 size zero) and the prior local `admin-ui.test.ts` ("lists site images with show/hide controls"). Full suite result pending at checkpoint; no pass claimed. `npm run test:e2e` could not start the local dev server: EPERM listening on tsx Unix IPC pipe. No code, config or tests changed to bypass checks. Hold PR pending Claude's repo-side verification and any correct inventory fixture update; user explicitly reserves tests/workflows for Claude.
+
+Final verification result: 177/180 tests passed. Third failure `rework.test.ts:198` expects creating a new chapter to allocate 002 and return HTTP 201, but receives 500 now that Chapter 002 exists. The tests asserting 002 is empty/next need repo-side fixture reconciliation; no changes by Toto. Existing admin UI local failure also remains. Bundle passed independently; E2E blocked before browser launch.
