@@ -10,3 +10,4 @@ One line per pull request, oldest first: `- <date, UTC> | <#PR or branch> | <age
 - 2026-12-28 | #51 | claude-duet: made | type-check the site with TypeScript 7 via an alias while ESLint stays on 6.x, so Dependabot stops opening TS 7 PRs that cannot install
 - 2026-12-30 | #54 | chatgpt-codex: made | stage chapter 001 v2 pages 007–011 for owner artwork review
 - 2026-12-30 | #55 | chatgpt-codex: made | generated and staged chapter 001 v2 pages 015–017, alt text and content indexes; historical entry for merged batch
+- 2026-12-31 | #57 | claude-duet: made | wired Toto's chapter 001 v2 pages 021–030 into the reader from Toto's art checkpoints and alt text

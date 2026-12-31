@@ -1,8 +1,8 @@
 # Chapter 001: Working Page Inventory
 
-## Current v2 · P018–P020 draft batch
+## Current v2 · P018–P030 draft batches
 
-Main: P001–P017 after merged PR #55. This batch adds P018–P020 as working drafts awaiting review; no final artwork approval implied. Each source PNG and WebP decodes at 1024 × 1536. The historical list and hashes below belong to v1, not the current v2 files.
+Main: P001–P017 after merged PR #55. Pending batches add P018–P030 as working drafts awaiting review; no final artwork approval implied. Each source PNG and WebP decodes at 1024 × 1536. The historical list and hashes below belong to v1, not the current v2 files.
 
 | v2 page | Source | Reader | Status |
 |---|---|---|---|
@@ -20,6 +20,16 @@ Main: P001–P017 after merged PR #55. This batch adds P018–P020 as working dr
 | 018 | [PNG](A01-C001-P018.png) | [WebP](../../../../site/pages/chapter-001/018.webp) | Draft review |
 | 019 | [PNG](A01-C001-P019.png) | [WebP](../../../../site/pages/chapter-001/019.webp) | Draft review |
 | 020 | [PNG](A01-C001-P020.png) | [WebP](../../../../site/pages/chapter-001/020.webp) | Draft review |
+| 021 | [PNG](A01-C001-P021.png) | [WebP](../../../../site/pages/chapter-001/021.webp) | Draft review |
+| 022 | [PNG](A01-C001-P022.png) | [WebP](../../../../site/pages/chapter-001/022.webp) | Draft review |
+| 023 | [PNG](A01-C001-P023.png) | [WebP](../../../../site/pages/chapter-001/023.webp) | Draft review |
+| 024 | [PNG](A01-C001-P024.png) | [WebP](../../../../site/pages/chapter-001/024.webp) | Draft review |
+| 025 | [PNG](A01-C001-P025.png) | [WebP](../../../../site/pages/chapter-001/025.webp) | Draft review |
+| 026 | [PNG](A01-C001-P026.png) | [WebP](../../../../site/pages/chapter-001/026.webp) | Draft review |
+| 027 | [PNG](A01-C001-P027.png) | [WebP](../../../../site/pages/chapter-001/027.webp) | Draft review |
+| 028 | [PNG](A01-C001-P028.png) | [WebP](../../../../site/pages/chapter-001/028.webp) | Draft review |
+| 029 | [PNG](A01-C001-P029.png) | [WebP](../../../../site/pages/chapter-001/029.webp) | Draft review |
+| 030 | [PNG](A01-C001-P030.png) | [WebP](../../../../site/pages/chapter-001/030.webp) | Draft review |
 
 ## Historical v1 inventory
 
