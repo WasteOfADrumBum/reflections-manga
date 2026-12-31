@@ -2,12 +2,19 @@
 
 > **Current retelling · November 18, 2026.** Start with the [v2 page guide and 30 prompts](page-guide-v2.md) or read the [v2 script](script-v2.md). The earlier lock on pages 1–20 and the 32-page plan below belong to v1. Generate page 001-v2 with Ruby, Ethan and Morgan's sheets, then follow the guide in sequence. Existing renders belong to the earlier version.
 
-## Current v2 production · Dec 30, 2026 · artwork review
+## Current v2 production · Dec 31, 2026 UTC · artwork review
 
-- Merged PR #54 has P001–P014 on main; this batch adds P015–P017 drafts. P015: Morgan and Ruby talk about the picture, Ethan stands. P016: Ethan reviews the stored steps photo; revised top panel shows the phone facing Ethan, then a pinch-zoom on glass. The phone photo is visually similar to P010 but not pixel-identical; compare during later photo-continuity repairs. P017: Morgan stands, Ruby speaks to Ethan, phone remains pocketed.
+- Main has P001–P017 after Claude merged [PR #55](https://github.com/WasteOfADrumBum/reflections-manga/pull/55), exact-head Studio CI passed. This batch adds P018–P020 drafts. P018: lemon slices and the children; corrected Avery’s music-note shirt and Ethan holding the wedge. P019: afternoon kitchen, empty cups and hand-bound album; Ruby’s wish. P020: Morgan’s reflection, playful dialogue, return album closed to cabinet.
+- Three stacked panels each; actual lettering and panel counts checked visually. Minor draft review: P020 shows closed album at cabinet before Morgan picks it up and then Ruby returns it; the transfer is implied rather than shown. Ethan remains somewhat muscular in P018 compared with his softer model sheet. Preserve P010/P011/P016 photo-continuity concerns for later art-only revision.
+- Pre-PR verification: npm ci succeeded with workspace cache; all 20 numbered reader entries and alt text, PNG/WebP decodes, whitespace check and bundle verification passed. Local unchanged main admin test failed at `admin-ui.test.ts:218`; Node 22 batch run reproduces `lists site images with show/hide controls`. Playwright Chromium download returned 403. Holding PR for successful verification, as with #55; Claude owns repository-side checks.
+- Next P021 from selected P020; keep the album closed on the low cabinet, first-day outfits; follow exact v2 prompt. Claude reviews and merges clean content PRs; no final artwork approval implied.
+
+### Prior batch checkpoint (PR #55)
+
+- Merged PR #54 had P001–P014; PR #55 added P015–P017 drafts. P015: Morgan and Ruby talk about the picture, Ethan stands. P016: Ethan reviews the stored steps photo; revised top panel shows the phone facing Ethan, then a pinch-zoom on glass. The phone photo is visually similar to P010 but not pixel-identical; compare during later photo-continuity repairs. P017: Morgan stands, Ruby speaks to Ethan, phone remains pocketed.
 - Review: exact lettering and panel counts checked visually (3/4/3); Ethan is slightly more muscular than the intended soft build in P015; character likenesses and clothes retained. Earlier P010/P011 phone concerns remain separate art repair.
-- Pre-PR verification: dependency install succeeded with workspace cache; 17 sequential reader assets/alt texts, PNG/WebP decodes, diff whitespace, and Studio bundle check passed. The unchanged main checkout and this content batch both failed the same existing admin UI accessibility test (`lists site images with show/hide controls`, label-content-name-mismatch at `admin-ui.test.ts:218`); Playwright Chromium download returned HTTP 403. PR held pending successful checks; no test, workflow or application-code changes. Claude can reproduce on this branch in its normal environment.
-- Next after this batch: P018 from selected P017. Claude owns clean PR reviews, merges and live-site verification. All pending artwork remains draft.
+- Pre-PR verification: dependency install succeeded with workspace cache; 17 sequential reader assets/alt texts, PNG/WebP decodes, diff whitespace, and Studio bundle check passed. The unchanged main checkout and this content batch both failed the same existing admin UI accessibility test (`lists site images with show/hide controls`, label-content-name-mismatch at `admin-ui.test.ts:218`); Playwright Chromium download returned HTTP 403. Initially held locally; Claude verified full Studio CI in PR #55 and merged. No tests, workflow or application-code changes made by Toto.
+- At that checkpoint, next was P018 from selected P017. Claude owns clean PR reviews, merges and live-site verification. All pending artwork remains draft.
 
 ### Prior batch checkpoint (PR #54)
 
