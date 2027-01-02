@@ -12,3 +12,5 @@ One line per pull request, oldest first: `- <date, UTC> | <#PR or branch> | <age
 - 2026-12-30 | #55 | chatgpt-codex: made | generated and staged chapter 001 v2 pages 015–017, alt text and content indexes; historical entry for merged batch
 - 2026-12-31 | #57 | claude-duet: made | wired Toto's chapter 001 v2 pages 021–030 into the reader from Toto's art checkpoints and alt text
 - 2026-12-31 | #56 | chatgpt-codex: made | generated and staged chapter 001 v2 pages 018–020, alt text and content index; historical entry for merged batch
+- 2027-01-02 | #58 | chatgpt-codex: made | generated and staged chapter 002 v1 pages 001–004, draft script/prompts and alt text; historical entry for merged batch
+- 2027-01-02 | #59 | chatgpt-codex: made | generated and staged chapter 002 v1 pages 005–008 and actual alt text; historical entry for merged batch
