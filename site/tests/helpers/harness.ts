@@ -25,7 +25,9 @@ export const CRON_SECRET = "test-cron-secret-0123456789abcdef";
  * (PR 32): chapter 001 shows only v2 page 001, with manuscript art for
  * pages 001–006. The v1 reader files live in site/pages/chapter-001/version_1/.
  * Freeze both reader and manuscript inventory so fixture expectations stay
- * deterministic as new real artwork is added to the repository.
+ * deterministic as new real artwork is added to the repository. Chapter 002
+ * is frozen at its pre-draft state (cover only, no story folder), so tests
+ * that create or inspect chapter 002 keep working as real chapter 002 pages land.
  */
 export class V2ReaderRepo implements RepoSource {
   private chaptersJs: Promise<string | null> | undefined;
@@ -33,11 +35,21 @@ export class V2ReaderRepo implements RepoSource {
   private static hidden(p: string) {
     const reader = /^site\/pages\/chapter-001\/(\d{3})\.webp$/.exec(p);
     const manuscript = /^stories\/arc-01\/chapter-001\/pages\/A01-C001-P(\d{3})\.png$/.exec(p);
-    return (reader != null && Number(reader[1]) > 1) || (manuscript != null && Number(manuscript[1]) > 6);
+    const laterChapter = /^(site\/pages\/chapter-002|stories\/arc-01\/chapter-002)(\/|$)/.test(p);
+    return (reader != null && Number(reader[1]) > 1) || (manuscript != null && Number(manuscript[1]) > 6) || laterChapter;
+  }
+  private static emptyPages(js: string, id: string) {
+    const block = findChapterBlock(js, id);
+    if (!block) return js;
+    const open = js.indexOf("pages: [", block.start);
+    if (open < 0 || open > block.end) return js;
+    const close = matchBracket(js, open + "pages: ".length, "[", "]");
+    return `${js.slice(0, open)}pages: []${js.slice(close + 1)}`;
   }
   private readerJs() {
     this.chaptersJs ??= this.base.readText("site/js/chapters.js").then((js) => {
       if (!js) return js;
+      js = V2ReaderRepo.emptyPages(js, "002");
       const block = findChapterBlock(js, "001");
       if (!block) return js;
       const open = js.indexOf("pages: [", block.start);

@@ -148,10 +148,14 @@ window.REFLECTIONS_CHAPTERS = [
     id: "002",
     arc: 1,
     title: "Different Languages",
-    coverOnly: true,
-    note: "Chapter cover preview. Story pages are coming soon.",
-    cast: [],
-    pages: []
+    note: "The first 4 of 16 proposed story pages are an early draft; artwork and story may be revised.",
+    cast: ["ethan-walker", "morgan-hayes", "ruby-bennett-walker", "rowan-hayes-walker", "riley-hayes-walker", "avery-bennett-walker"],
+    pages: [
+      { src: "/pages/chapter-002/001.webp", alt: "Later that day, Ethan listens while Rowan taps pencils at the kitchen table. Avery asks him to repeat the rhythm at the same speed. Riley taps along and declares they are a band; Ethan jokes that they have a drummer.", width: 1024, height: 1536 },
+      { src: "/pages/chapter-002/002.webp", alt: "Morgan stands at the back door holding her keys and invites Ethan for a drive. He asks if she means right now. She offers an open hand and says there are no errands, just the long way home.", width: 1024, height: 1536 },
+      { src: "/pages/chapter-002/003.webp", alt: "Ethan says he hoped to stay in for a bit. Morgan looks disappointed and lowers her keys, taking his hesitation personally. Ethan opens his hands and says that is not what he meant, privately thinking there is now a wrong answer.", width: 1024, height: 1536 },
+      { src: "/pages/chapter-002/004.webp", alt: "Ethan reaches for his shoes, offering to go. Morgan raises an open palm and says not like that. She walks onto the porch holding her keys; Ethan stands inside with shoes untouched, and Ruby watches from beside the table carrying two mugs.", width: 1024, height: 1536 }
+    ]
   },
   {
     id: "003",
