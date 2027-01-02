@@ -173,10 +173,14 @@ window.REFLECTIONS_CHAPTERS = [
     id: "003",
     arc: 1,
     title: "Right Beside You",
-    coverOnly: true,
-    note: "Chapter cover preview. Story pages are coming soon.",
-    cast: [],
-    pages: []
+    note: "The first 4 of 16 proposed story pages are an early draft; artwork and story may be revised.",
+    cast: ["ethan-walker", "morgan-hayes", "ruby-bennett-walker", "rowan-hayes-walker", "riley-hayes-walker", "avery-bennett-walker"],
+    pages: [
+      { src: "/pages/chapter-003/001.webp", alt: "A few evenings later, Rowan builds a wooden block tower with Riley watching, while Avery arranges a rainbow of blocks on the living-room rug. She holds up a purple block to show Ethan, who smiles and praises her colors.", width: 1024, height: 1536 },
+      { src: "/pages/chapter-003/002.webp", alt: "Morgan knits in an armchair. Riley approaches with a blue block and asks her to look at the tower. Morgan pauses and tells Riley to show her, then smiles and praises the tower's height.", width: 1024, height: 1536 },
+      { src: "/pages/chapter-003/003.webp", alt: "Ruby carries a basket of folded towels near the kitchen. Ethan offers help. Ruby rests the basket on the counter and rubs her temple, saying these are the last towels. Ethan lifts the basket and offers to put them away.", width: 1024, height: 1536 },
+      { src: "/pages/chapter-003/004.webp", alt: "Later, Ethan holds a cream mug on the gray sofa beside Ruby, while Morgan knits in an armchair. Ethan asks how Ruby's day was. She looks down and answers, “Long.”", width: 1024, height: 1536 }
+    ]
   },
   {
     id: "004",

@@ -7,8 +7,8 @@ Status: **working draft plan, not new canon or publication approval**. Continue 
 | Arc | Story | Concept | Stage |
 |---|---|---|---|
 | 1 | 001 | Three Hearts, Different Needs | Chapter 001 v2, all 30 draft pages merged via PRs #56 and #57; final continuity review pending |
-| 1 | 002 | Different Languages | Chapter 002 v1, proposed 16-page draft script/prompt pack; P001–P008 merged; P009–P012 draft batch staged, P013 next |
-| 1 | 009 | Right Beside You | Concept; chapter 003 cover exists; draft script/prompt pack needed |
+| 1 | 002 | Different Languages | Chapter 002 v1, all 16 draft pages merged via PRs #58–#61; final continuity review pending |
+| 1 | 009 | Right Beside You | Chapter 003 v1, proposed 16-page draft script/prompt pack; P001–P004 staged; P005 next |
 | 1 | 007 | Always the One Who Reaches | Concept; chapter 004 cover exists; draft script/prompt pack needed |
 | 2 | 003 | The Weight of Everything | Concept; prepare scope and draft from established roadmap |
 | 2 | 004 | Words That Never Arrived | Concept; resolve privacy/consent before scripting |

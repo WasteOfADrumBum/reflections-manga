@@ -1,0 +1,8 @@
+# Continuity — Chapter 003 proposal v1
+- Prior chapter draft ends with a small step toward direct communication; it does not resolve the marriage. No drive, photo choice, or change to ring status established.
+- The existing cover depicts Ethan and Ruby on gray sofa and Morgan knitting in a brown armchair. Use this environment and outfit palette. End card remains unchanged.
+- Episode wardrobe: Ethan olive short-sleeve henley/black jeans, no ring; Morgan olive open overshirt/black tee/dark jeans, bare left ring finger; Ruby blush cardigan/ivory cable-knit/dark leggings, left wedding band only. Canonical faces/proportions from registered sheets. These are repeatable casual outfits, not proof of a single permanent routine.
+- Rowan 9, 130 cm, blue/orange; Avery 7, 126 cm, pastel/lavender music note; Riley about 6, 110 cm, purple/teal. Rowan only 4 cm taller than Avery; no invented visible autism trait. All recognize all three adults as parents.
+- P001–005 same evening; P006 explicitly another evening, P007–016 within the proposed later period (no calendar date). Warm lamp, dark windows. Gray knitting in a basket, cream mug, block tower, laundry basket/towels, closed album if kitchen cabinet visible. No bedtime or bedroom arrangements implied.
+- Morgan's knitting is an incidental draft activity consistent with cover; it doesn't make her uncaring. Ruby's stitch interest from Chapter 002 remains separate.
+- Three stacked panels/page, portrait 1024×1536, English LTR/down, speech/thought/narration distinctions. Exact dialogue from script and prompts. Draft only. No adult gate change or explicit content.

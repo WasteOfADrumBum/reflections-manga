@@ -1,0 +1,8 @@
+# Chapter 003 v1 — Right Beside You (DRAFT) handoff
+
+Story009, reading position three. The previous chapter's 16 draft pages are merged in #61. Existing chapter 003 cover/end card and gate unchanged. New proposed chapter comprises 16 pages; first four generated and visually compared to exact prompts. No new canon approved. No new permanent household schedule or explicit imagery.
+
+Read [outline](outline.md), [script](script.md), [continuity](continuity.md), [page guide](page-guide.md) and [actual alt text and draft notes](pages/index.md). Continue P005–008 from P004: same evening, Ethan left cream mug, Ruby right with pink cardigan/ivory knit, Morgan right/background in brown armchair with gray knitting, warm lamp and dark window. P006 is explicitly another evening. Keep four-page batches, no need for repeated approval, and preserve unresolved issues as draft. Claude owns review, tests/fixtures, merge and live verification.
+
+## Local pre-PR verification (2027-01-02 UTC)
+All eight files decode 1024×1536, exact dialogue visually checked, git diff --check clean; reader inventory verified 30, 16, and 4 sequential pages with alt/dimensions and actual assets. npm ci, Node 22 lint/typecheck and standalone bundle (2.64 MB/561 modules) passed. npm run verify 179/180 tests: only known local admin-ui.test.ts:218 label-content-name-mismatch in gallery move buttons failed (also occurred on the previous chapter batches). npm run test:e2e could not start tsx Unix IPC (EPERM), before browser launch. No test, workflow, admin or config changes; no PR opened. Claude can run repository CI and open/merge after checks pass. All newly-added pages are draft.

@@ -1,0 +1,9 @@
+# Chapter 003 v1 — draft page inventory
+Four of 16 proposed pages generated. Draft only; no final canon approval.
+
+| Page | Source | Reader | Actual alt text | Review |
+|---|---|---|---|---|
+| 001 | [PNG](A01-C003-P001.png) | [WebP](../../../../site/pages/chapter-003/001.webp) | A few evenings later, Rowan builds a wooden block tower with Riley watching, while Avery arranges a rainbow of blocks on the living-room rug. She holds up a purple block to show Ethan, who smiles and praises her colors. | Three distinct children, exact narration/dialogue; Riley watches rather than actively builds and Ethan changes viewing angle between panels. |
+| 002 | [PNG](A01-C003-P002.png) | [WebP](../../../../site/pages/chapter-003/002.webp) | Morgan knits in an armchair. Riley approaches with a blue block and asks her to look at the tower. Morgan pauses and tells Riley to show her, then smiles and praises the tower's height. | Gray knitting and two needles, exact dialogue, Riley's pointing direction depends on room angle; block not shown after first panel. |
+| 003 | [PNG](A01-C003-P003.png) | [WebP](../../../../site/pages/chapter-003/003.webp) | Ruby carries a basket of folded towels near the kitchen. Ethan offers help. Ruby rests the basket on the counter and rubs her temple, saying these are the last towels. Ethan lifts the basket and offers to put them away. | Exact dialogue; kitchen/living room join and closed book on foreground counter vary from earlier album geography. No photo chosen. |
+| 004 | [PNG](A01-C003-P004.png) | [WebP](../../../../site/pages/chapter-003/004.webp) | Later, Ethan holds a cream mug on the gray sofa beside Ruby, while Morgan knits in an armchair. Ethan asks how Ruby's day was. She looks down and answers, “Long.” | Exact lettering and cover-inspired seating; Ruby’s band appears on differing hands between shots, and Ethan still reads somewhat broad. |
