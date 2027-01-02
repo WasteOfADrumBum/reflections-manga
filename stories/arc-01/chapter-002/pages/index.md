@@ -1,6 +1,6 @@
 # Chapter 002 v1 draft page inventory
 
-Twelve of 16 proposed pages generated. All are draft; no final canon approval.
+All 16 proposed pages generated. All are draft; no final canon approval.
 
 | Page | Source | Reader WebP | Actual alt text | Review |
 | --- | --- | --- | --- | --- |
@@ -16,3 +16,7 @@ Twelve of 16 proposed pages generated. All are draft; no final canon approval.
 | 010 | [PNG](A01-C002-P010.png) | [WebP](../../../../site/pages/chapter-002/010.webp) | Ethan stands by the door and tells Morgan he wanted to stay home. She admits she heard this as rejection; he sits beside her with space between them and clarifies that he wanted her, but not the drive. | Keys obscured in clasped hands; visible again on P011. |
 | 011 | [PNG](A01-C002-P011.png) | [WebP](../../../../site/pages/chapter-002/011.webp) | Morgan acknowledges the distinction, then studies the car keys in her open palm and explains it did not feel that way. Ethan asks whether he can say no without her hearing it as rejection; she listens. | Seating, key fob and daytime continuity consistent. |
 | 012 | [PNG](A01-C002-P012.png) | [WebP](../../../../site/pages/chapter-002/012.webp) | Morgan closes her fingers around her keys and says she can try but may still be disappointed. Ethan offers an open palm and accepts this; she rests her fingertips on it and invites him to join her when he wants to. | Ethan’s build remains somewhat broad; gentle hand gesture and keys retained. |
+| 013 | [PNG](A01-C002-P013.png) | [WebP](../../../../site/pages/chapter-002/013.webp) | In the warmly lit kitchen at night, Ethan asks Ruby about the stitch she had mentioned. She says she almost told him it did not matter, and he turns toward her and asks to hear it again. | Corrected the first pass to restore the indoor kitchen and rose/green mugs. Ethan's build remains broader than the intended dad bod. |
+| 014 | [PNG](A01-C002-P014.png) | [WebP](../../../../site/pages/chapter-002/014.webp) | Ruby gestures as if stitching and explains that she wanted to share something she liked, not give Ethan a job. He tells her he is here; she smiles slightly as he listens. | Dialogue and silent final panel verified; keep Ruby's band on her left hand. |
+| 015 | [PNG](A01-C002-P015.png) | [WebP](../../../../site/pages/chapter-002/015.webp) | All three adults sit at the kitchen table. Ethan says he wants his yes to be sincere; Morgan asks him not to agree just to stop her being upset, and Ruby asks him not to wait for her to say everything is fine. | Morgan is cropped out of the last panel; Ruby's visible band may be on the wrong hand in that panel. |
+| 016 | [PNG](A01-C002-P016.png) | [WebP](../../../../site/pages/chapter-002/016.webp) | Ethan tells Ruby and Morgan he can start there. Morgan sets her keys on the table and suggests trying the long way another day; Ruby holds her rose mug. In the wide final panel Ethan reflects that showing something is not the same as being heard. | Three-person composition, keys, mug colors, and final thought bubble verified. Door/porch layout slightly shifts in wide panel. |

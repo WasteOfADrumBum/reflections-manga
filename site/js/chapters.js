@@ -148,7 +148,7 @@ window.REFLECTIONS_CHAPTERS = [
     id: "002",
     arc: 1,
     title: "Different Languages",
-    note: "The first 12 of 16 proposed story pages are an early draft; artwork and story may be revised.",
+    note: "All 16 pages are up as an early look. The artwork and story are still in draft and may be revised.",
     cast: ["ethan-walker", "morgan-hayes", "ruby-bennett-walker", "rowan-hayes-walker", "riley-hayes-walker", "avery-bennett-walker"],
     pages: [
       { src: "/pages/chapter-002/001.webp", alt: "Later that day, Ethan listens while Rowan taps pencils at the kitchen table. Avery asks him to repeat the rhythm at the same speed. Riley taps along and declares they are a band; Ethan jokes that they have a drummer.", width: 1024, height: 1536 },
@@ -162,7 +162,11 @@ window.REFLECTIONS_CHAPTERS = [
       { src: "/pages/chapter-002/009.webp", alt: "A little later, Ethan sits alone at the kitchen table with the green mug. He looks down at his hands, wondering what he actually wanted, then walks toward the open porch door in socks.", width: 1024, height: 1536 },
       { src: "/pages/chapter-002/010.webp", alt: "Ethan stands by the door and tells Morgan he wanted to stay home. She admits she heard this as rejection; he sits beside her with space between them and clarifies that he wanted her, but not the drive.", width: 1024, height: 1536 },
       { src: "/pages/chapter-002/011.webp", alt: "Morgan acknowledges the distinction, then studies the car keys in her open palm and explains it did not feel that way. Ethan asks whether he can say no without her hearing it as rejection; she listens.", width: 1024, height: 1536 },
-      { src: "/pages/chapter-002/012.webp", alt: "Morgan closes her fingers around her keys and says she can try but may still be disappointed. Ethan offers an open palm and accepts this; she rests her fingertips on it and invites him to join her when he wants to.", width: 1024, height: 1536 }
+      { src: "/pages/chapter-002/012.webp", alt: "Morgan closes her fingers around her keys and says she can try but may still be disappointed. Ethan offers an open palm and accepts this; she rests her fingertips on it and invites him to join her when he wants to.", width: 1024, height: 1536 },
+      { src: "/pages/chapter-002/013.webp", alt: "In the warmly lit kitchen at night, Ethan asks Ruby about the stitch she had mentioned. She says she almost told him it did not matter, and he turns toward her and asks to hear it again.", width: 1024, height: 1536 },
+      { src: "/pages/chapter-002/014.webp", alt: "Ruby gestures as if stitching and explains that she wanted to share something she liked, not give Ethan a job. He tells her he is here; she smiles slightly as he listens.", width: 1024, height: 1536 },
+      { src: "/pages/chapter-002/015.webp", alt: "All three adults sit at the kitchen table. Ethan says he wants his yes to be sincere; Morgan asks him not to agree just to stop her being upset, and Ruby asks him not to wait for her to say everything is fine.", width: 1024, height: 1536 },
+      { src: "/pages/chapter-002/016.webp", alt: "Ethan tells Ruby and Morgan he can start there. Morgan sets her keys on the table and suggests trying the long way another day; Ruby holds her rose mug. In the wide final panel Ethan reflects that showing something is not the same as being heard.", width: 1024, height: 1536 }
     ]
   },
   {
