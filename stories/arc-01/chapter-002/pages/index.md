@@ -1,6 +1,6 @@
 # Chapter 002 v1 draft page inventory
 
-Four of 16 proposed pages generated. All are draft; no final canon approval.
+Eight of 16 proposed pages generated. All are draft; no final canon approval.
 
 | Page | Source | Reader WebP | Actual alt text | Review |
 | --- | --- | --- | --- | --- |
@@ -8,3 +8,7 @@ Four of 16 proposed pages generated. All are draft; no final canon approval.
 | 002 | [PNG](A01-C002-P002.png) | [WebP](../../../../site/pages/chapter-002/002.webp) | Morgan stands at the back door holding her keys and invites Ethan for a drive. He asks if she means right now. She offers an open hand and says there are no errands, just the long way home. | Keys shift hands between panels; Morgan holds only one set. |
 | 003 | [PNG](A01-C002-P003.png) | [WebP](../../../../site/pages/chapter-002/003.webp) | Ethan says he hoped to stay in for a bit. Morgan looks disappointed and lowers her keys, taking his hesitation personally. Ethan opens his hands and says that is not what he meant, privately thinking there is now a wrong answer. | Corrected speech-before-thought order in panel 3; keys shift hands across shots. |
 | 004 | [PNG](A01-C002-P004.png) | [WebP](../../../../site/pages/chapter-002/004.webp) | Ethan reaches for his shoes, offering to go. Morgan raises an open palm and says not like that. She walks onto the porch holding her keys; Ethan stands inside with shoes untouched, and Ruby watches from beside the table carrying two mugs. | Shoes remain untouched; Ruby’s band is obscured by mug grip. |
+| 005 | [PNG](A01-C002-P005.png) | [WebP](../../../../site/pages/chapter-002/005.webp) | Ruby places a rose mug and a green mug on the kitchen table. Ethan thanks her while looking toward the porch; Ruby smiles and says she has something to tell him. | Ethan's broad build could be softened in a later art pass. |
+| 006 | [PNG](A01-C002-P006.png) | [WebP](../../../../site/pages/chapter-002/006.webp) | Ruby excitedly explains that she finally figured out a stitch. Ethan gives a distracted reply while reaching for his green mug; Ruby tells him that he is listening for Morgan. | First-panel gaze may partly align with Ruby rather than the door. |
+| 007 | [PNG](A01-C002-P007.png) | [WebP](../../../../site/pages/chapter-002/007.webp) | Ethan turns to Ruby and explains that he thought resolving the issue would let him listen. Ruby replies that she did not need him to fix anything, then takes her rose mug outside while Ethan remains at the table. | Ethan's broad build could be softened in a later art pass. |
+| 008 | [PNG](A01-C002-P008.png) | [WebP](../../../../site/pages/chapter-002/008.webp) | On the porch, Morgan says she did not want Ethan to agree because she was upset. Ruby explains his distraction; Morgan looks down at her keys, and the two agree Ruby does not need to fix their relationship. | Porch and door geometry approximate; rose mug out of frame in the last panel. |
