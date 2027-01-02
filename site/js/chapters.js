@@ -148,7 +148,7 @@ window.REFLECTIONS_CHAPTERS = [
     id: "002",
     arc: 1,
     title: "Different Languages",
-    note: "The first 8 of 16 proposed story pages are an early draft; artwork and story may be revised.",
+    note: "The first 12 of 16 proposed story pages are an early draft; artwork and story may be revised.",
     cast: ["ethan-walker", "morgan-hayes", "ruby-bennett-walker", "rowan-hayes-walker", "riley-hayes-walker", "avery-bennett-walker"],
     pages: [
       { src: "/pages/chapter-002/001.webp", alt: "Later that day, Ethan listens while Rowan taps pencils at the kitchen table. Avery asks him to repeat the rhythm at the same speed. Riley taps along and declares they are a band; Ethan jokes that they have a drummer.", width: 1024, height: 1536 },
@@ -158,7 +158,11 @@ window.REFLECTIONS_CHAPTERS = [
       { src: "/pages/chapter-002/005.webp", alt: "Ruby places a rose mug and a green mug on the kitchen table. Ethan thanks her while looking toward the porch; Ruby smiles and says she has something to tell him.", width: 1024, height: 1536 },
       { src: "/pages/chapter-002/006.webp", alt: "Ruby excitedly explains that she finally figured out a stitch. Ethan gives a distracted reply while reaching for his green mug; Ruby tells him that he is listening for Morgan.", width: 1024, height: 1536 },
       { src: "/pages/chapter-002/007.webp", alt: "Ethan turns to Ruby and explains that he thought resolving the issue would let him listen. Ruby replies that she did not need him to fix anything, then takes her rose mug outside while Ethan remains at the table.", width: 1024, height: 1536 },
-      { src: "/pages/chapter-002/008.webp", alt: "On the porch, Morgan says she did not want Ethan to agree because she was upset. Ruby explains his distraction; Morgan looks down at her keys, and the two agree Ruby does not need to fix their relationship.", width: 1024, height: 1536 }
+      { src: "/pages/chapter-002/008.webp", alt: "On the porch, Morgan says she did not want Ethan to agree because she was upset. Ruby explains his distraction; Morgan looks down at her keys, and the two agree Ruby does not need to fix their relationship.", width: 1024, height: 1536 },
+      { src: "/pages/chapter-002/009.webp", alt: "A little later, Ethan sits alone at the kitchen table with the green mug. He looks down at his hands, wondering what he actually wanted, then walks toward the open porch door in socks.", width: 1024, height: 1536 },
+      { src: "/pages/chapter-002/010.webp", alt: "Ethan stands by the door and tells Morgan he wanted to stay home. She admits she heard this as rejection; he sits beside her with space between them and clarifies that he wanted her, but not the drive.", width: 1024, height: 1536 },
+      { src: "/pages/chapter-002/011.webp", alt: "Morgan acknowledges the distinction, then studies the car keys in her open palm and explains it did not feel that way. Ethan asks whether he can say no without her hearing it as rejection; she listens.", width: 1024, height: 1536 },
+      { src: "/pages/chapter-002/012.webp", alt: "Morgan closes her fingers around her keys and says she can try but may still be disappointed. Ethan offers an open palm and accepts this; she rests her fingertips on it and invites him to join her when he wants to.", width: 1024, height: 1536 }
     ]
   },
   {

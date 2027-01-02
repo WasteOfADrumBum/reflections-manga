@@ -1,6 +1,6 @@
 # Chapter 002 v1 draft page inventory
 
-Eight of 16 proposed pages generated. All are draft; no final canon approval.
+Twelve of 16 proposed pages generated. All are draft; no final canon approval.
 
 | Page | Source | Reader WebP | Actual alt text | Review |
 | --- | --- | --- | --- | --- |
@@ -12,3 +12,7 @@ Eight of 16 proposed pages generated. All are draft; no final canon approval.
 | 006 | [PNG](A01-C002-P006.png) | [WebP](../../../../site/pages/chapter-002/006.webp) | Ruby excitedly explains that she finally figured out a stitch. Ethan gives a distracted reply while reaching for his green mug; Ruby tells him that he is listening for Morgan. | First-panel gaze may partly align with Ruby rather than the door. |
 | 007 | [PNG](A01-C002-P007.png) | [WebP](../../../../site/pages/chapter-002/007.webp) | Ethan turns to Ruby and explains that he thought resolving the issue would let him listen. Ruby replies that she did not need him to fix anything, then takes her rose mug outside while Ethan remains at the table. | Ethan's broad build could be softened in a later art pass. |
 | 008 | [PNG](A01-C002-P008.png) | [WebP](../../../../site/pages/chapter-002/008.webp) | On the porch, Morgan says she did not want Ethan to agree because she was upset. Ruby explains his distraction; Morgan looks down at her keys, and the two agree Ruby does not need to fix their relationship. | Porch and door geometry approximate; rose mug out of frame in the last panel. |
+| 009 | [PNG](A01-C002-P009.png) | [WebP](../../../../site/pages/chapter-002/009.webp) | A little later, Ethan sits alone at the kitchen table with the green mug. He looks down at his hands, wondering what he actually wanted, then walks toward the open porch door in socks. | Sip implied; shoes remain by door. |
+| 010 | [PNG](A01-C002-P010.png) | [WebP](../../../../site/pages/chapter-002/010.webp) | Ethan stands by the door and tells Morgan he wanted to stay home. She admits she heard this as rejection; he sits beside her with space between them and clarifies that he wanted her, but not the drive. | Keys obscured in clasped hands; visible again on P011. |
+| 011 | [PNG](A01-C002-P011.png) | [WebP](../../../../site/pages/chapter-002/011.webp) | Morgan acknowledges the distinction, then studies the car keys in her open palm and explains it did not feel that way. Ethan asks whether he can say no without her hearing it as rejection; she listens. | Seating, key fob and daytime continuity consistent. |
+| 012 | [PNG](A01-C002-P012.png) | [WebP](../../../../site/pages/chapter-002/012.webp) | Morgan closes her fingers around her keys and says she can try but may still be disappointed. Ethan offers an open palm and accepts this; she rests her fingertips on it and invites him to join her when he wants to. | Ethan’s build remains somewhat broad; gentle hand gesture and keys retained. |
